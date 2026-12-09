@@ -1,0 +1,102 @@
+{
+  "schema_version": 7,
+  "search_schema_version": 2,
+  "builder": "a0cceb5f9b0a3396",
+  "built_at": "2026-12-09T15:01:16+00:00",
+  "built_from": null,
+  "scope": "public",
+  "search": {
+    "version": 2,
+    "shards": [
+      "pesquisa-00.db.gz",
+      "pesquisa-01.db.gz",
+      "pesquisa-02.db.gz",
+      "pesquisa-03.db.gz",
+      "pesquisa-04.db.gz",
+      "pesquisa-05.db.gz",
+      "pesquisa-06.db.gz",
+      "pesquisa-07.db.gz",
+      "pesquisa-08.db.gz",
+      "pesquisa-09.db.gz",
+      "pesquisa-0a.db.gz",
+      "pesquisa-0b.db.gz",
+      "pesquisa-0c.db.gz",
+      "pesquisa-0d.db.gz",
+      "pesquisa-0e.db.gz",
+      "pesquisa-0f.db.gz"
+    ]
+  },
+  "files": {
+    "meta.db": {
+      "size": 139264,
+      "sha256": "bad577bf1565a296900c49fc6ad29a1ae18360a0845811c30da7a9746c246c92"
+    },
+    "pesquisa-00.db.gz": {
+      "size": 885,
+      "sha256": "3f2b75aa36ccab0f199c9a97942386935f93cd3107e3c5b3b4ec87c59695974c"
+    },
+    "pesquisa-01.db.gz": {
+      "size": 885,
+      "sha256": "a9dc6e0ac3b74d2ea6d1749099187172be554cea53c1f745a3ea49515be14a93"
+    },
+    "pesquisa-02.db.gz": {
+      "size": 885,
+      "sha256": "f8943fb917d6e0ab6fca96022bef13500aa293bba64dd4bbce1f36e3c13db7bf"
+    },
+    "pesquisa-03.db.gz": {
+      "size": 885,
+      "sha256": "c44c599809edd1e81d237014978fcd91d262ee2a8e12da66d50422dad57f4950"
+    },
+    "pesquisa-04.db.gz": {
+      "size": 886,
+      "sha256": "fdaa99b4244ce84a157087b5ee04d6c083a836d7d606e1be9f8ed0f9ca12cc6e"
+    },
+    "pesquisa-05.db.gz": {
+      "size": 885,
+      "sha256": "17462f60087ee55cbacf118b4855c2023959783a3f111a1f7bd1e2e3aa440e14"
+    },
+    "pesquisa-06.db.gz": {
+      "size": 885,
+      "sha256": "5bb192fe41e1c5e81b30881e45df8d35551b92a2a6e35aa366c4a6679312f79a"
+    },
+    "pesquisa-07.db.gz": {
+      "size": 885,
+      "sha256": "c2f706ecdc888a1d45a41141888cf5a35ddbb055a56ed0ddc7a60d0ec96f9e27"
+    },
+    "pesquisa-08.db.gz": {
+      "size": 886,
+      "sha256": "937c61e85b1ed070a25bbd223fdf704ca4d663642601c278cdf2e305b539dedf"
+    },
+    "pesquisa-09.db.gz": {
+      "size": 886,
+      "sha256": "b54ed8d8f2c663519a4413667ce19737e666a30010312bd3d97b4fcd276e964e"
+    },
+    "pesquisa-0a.db.gz": {
+      "size": 884,
+      "sha256": "168184bd1a241b74661e38b3df83d953e7b33331f136d78d553af5e133485b1b"
+    },
+    "pesquisa-0b.db.gz": {
+      "size": 884,
+      "sha256": "b11280e688297ee5d7a6e15feae6ffd36d9195af9a295c192c87986e9121ec9e"
+    },
+    "pesquisa-0c.db.gz": {
+      "size": 884,
+      "sha256": "8604737166db15dc5d917d4969d4b85591b0f7d0152a61b0e3df111bc1184ed0"
+    },
+    "pesquisa-0d.db.gz": {
+      "size": 883,
+      "sha256": "7ca86ace6bd3d849e7b0ff7296778a2113fdab4a7d91017bb245908a33335ab0"
+    },
+    "pesquisa-0e.db.gz": {
+      "size": 884,
+      "sha256": "46c96827f226303f4341a96811461e2efe44d2b435b015d352416587bc92708a"
+    },
+    "pesquisa-0f.db.gz": {
+      "size": 883,
+      "sha256": "a2de850892cba903814cee7157729360f6e61d7b0c7f76e07b9cc5b1acbd233b"
+    }
+  },
+  "content_digest": "0b6df889982033775320173af9d7e23bff66223b68fb4ba9194b6a8574cdefb6",
+  "documents": 0,
+  "owner": "Knowledge-Nexus"
+}
